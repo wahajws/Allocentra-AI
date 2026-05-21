@@ -1,0 +1,19 @@
+{
+  "name": "allocentra-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Allocentra AI investor and capital matching platform POC.",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "start": "node scripts/serve.js"
+  },
+  "keywords": [
+    "investor-platform",
+    "venture-capital",
+    "private-markets",
+    "ai-diligence",
+    "vercel"
+  ],
+  "license": "UNLICENSED"
+}
+

@@ -1,0 +1,16 @@
+# Dependencies and build output
+node_modules/
+dist/
+.vercel/
+
+# Local archives and research corpus
+*.zip
+_investor_corpus_index/
+Amast x Johan-*/
+Pitch Investment Books-*/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.log
+
